@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact & Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Contact & Booking</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<section>
+<h2>Book Your Trip</h2>
+<form id="booking">
+<label for="name">Full Name</label>
+<input id="name" required>
+<label for="email">Email</label>
+<input id="email" type="email" required>
+<label for="subject">Subject</label>
+<input id="subject" required>
+<label for="trip">Destination</label>
+<select id="trip">
+<option>Erbil</option>
+<option>Baku</option>
+<option>Beirut</option>
+</select>
+<label for="people">Passengers</label>
+<input id="people" type="number" min="1" value="1" required>
+<label for="date">Travel Date</label>
+<input id="date" type="date" required>
+<label for="message">Message</label>
+<textarea id="message" required></textarea>
+<h3 id="total"></h3>
+<button type="submit">Confirm Demo Booking</button>
+</form>
+<p>Address: Baghdad International Airport, Iraq</p>
+<p>Phone: 5511 / 07836000600</p>
+<a href="https://www.iraqiairways.com.iq/">Official Website</a>
+</section>
+</main>
+<footer>Travel & Tourism | Student Project 2026</footer>
+<script src="jt.js"></script>
+</body>
+</html>
